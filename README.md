@@ -1,4 +1,12 @@
-# Getting Started with Create React App
+# AI Fitness Planner App
+
+This is a full-stack fitness planning application with a React frontend and FastAPI backend. The application allows users to sign up, log in, and generate personalized fitness plans using AI.
+
+## Docker Deployment
+
+For easy deployment, this application can be run using Docker. See [README-Docker.md](README-Docker.md) for detailed instructions.
+
+## Original Create React App Info
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
